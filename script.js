@@ -1,4 +1,4 @@
-// Roamer Respite BnB Website JavaScript
+// The Shelteredspot Website JavaScript
 
 // Initialize EmailJS
 (function() {
@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeSmoothScrolling();
     initializeAnimations();
     
-    console.log('Roamer Respite website initialized successfully!');
+    console.log('The Shelteredspot website initialized successfully!');
 });
 
 // Date Picker Initialization
@@ -457,8 +457,8 @@ async function sendBookingNotificationEmail() {
         
         // Email template parameters
         const templateParams = {
-            to_email: 'Roamersrespite1@gmail.com',
-            to_name: 'Roamer Respite Team',
+            to_email: 'shelteredspot@gmail.com',
+            to_name: 'The Shelteredspot Team',
             subject: `New Booking: ${propertyName} - ${bookingReference}`,
             booking_reference: bookingReference,
             guest_name: `${firstName} ${lastName}`,
@@ -726,4 +726,4 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-console.log('Roamer Respite BnB Website - All systems ready! 🏠✨');
+console.log('The Shelteredspot Website - All systems ready! 🏠✨');

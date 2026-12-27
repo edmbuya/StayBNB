@@ -1,7 +1,7 @@
 # Email Notification Setup Instructions
 
 ## Overview
-Your Roamer Respite booking website now includes email notifications that will send booking details to **Roamersrespite1@gmail.com** whenever a customer completes a booking.
+Your The Shelteredspot booking website now includes email notifications that will send booking details to **shelteredspot@gmail.com** whenever a customer completes a booking.
 
 ## Setup Steps
 
@@ -14,7 +14,7 @@ Your Roamer Respite booking website now includes email notifications that will s
 1. In EmailJS dashboard, go to "Email Services"
 2. Click "Add New Service"
 3. Select "Gmail"
-4. Click "Connect Account" and authorize with your Gmail (Roamersrespite1@gmail.com)
+4. Click "Connect Account" and authorize with your Gmail (shelteredspot@gmail.com)
 5. Copy the **Service ID** (you'll need this later)
 
 ### 3. Create Email Template
@@ -25,7 +25,7 @@ Your Roamer Respite booking website now includes email notifications that will s
 ```
 Subject: New Booking: {{property_name}} - {{booking_reference}}
 
-Dear Roamer Respite Team,
+Dear The Shelteredspot Team,
 
 You have received a new booking! Here are the details:
 
@@ -54,7 +54,7 @@ Payment Method: {{payment_method}}
 {{special_requests}}
 
 ---
-Roamer Respite Booking System
+The Shelteredspot Booking System
 ```
 
 4. Save the template and copy the **Template ID**
@@ -87,7 +87,7 @@ const response = await emailjs.send(
 1. Save all changes
 2. Go to your website
 3. Complete a test booking
-4. Check your email (Roamersrespite1@gmail.com) for the notification
+4. Check your email (shelteredspot@gmail.com) for the notification
 
 ## Free Plan Limits
 - EmailJS free plan allows 200 emails per month
